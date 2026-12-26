@@ -3,7 +3,7 @@
 
 Status: working English translation of the Russian working edition 1.0; awaiting author approval and independent bilingual review. Translation date: 26 December 2026. Author of the source text v1.2 and edition 1.0: Andrei VISHNIAKOV (yaugust). Edition 1.0 is a derivative edition of the EDGE-ARTEL project; changes are listed in Section XX. Text licence: CC BY-SA 4.0.
 
-Source: [Russian edition](../ru/EDGE-ARTEL_1.0.md). The source revision and structural checks are recorded in [the translation record](../ПАСПОРТ_ПЕРЕВОДА_1.0.md). If the two texts diverge, consult the Russian source and record a correction rather than treating the difference as a new rule.
+Source: the Russian edition 1.0 is the source text; its public release on GitVerse is planned after review. The translation record is maintained in the project working repository. If the two texts diverge, consult the Russian source and record a correction in the Changelog rather than treating the difference as a new rule.
 
 ## Name and scope
 
