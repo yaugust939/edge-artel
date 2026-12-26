@@ -28,7 +28,7 @@ Start here:
 - [Research collaboration brief](research/collaboration-brief/en/Research_note.md)
 - [Resident presentation — 12 slides](presentations/residents/en/Resident_presentation.md)
 
-**GITLONIA** — first community core, separate repository: [yaugust939/gitlonia](https://github.com/yaugust939/gitlonia).
+**GITLONIA** — first community core, developed in the branch `gitlonia` of this repository: [GITLONIA 1.0 concept](concepts/gitlonia/en/GITLONIA_1.0_Concept.md). Standalone repository: [yaugust939/gitlonia](https://github.com/yaugust939/gitlonia).
 
 **Russian edition** — to be published on GitVerse after review.
 
